@@ -2,7 +2,7 @@ Hi, I'm Suhani. I build developer tools and full-stack web apps, mostly in Pytho
 
 ### [Kotahi author dashboard](https://github.com/suhani-kumar/kotahi-sk)
 
-Researchers use it to write, edit and track their paper submissions. Here I'm finding a draft and adding a co-author from an earlier paper, so nobody has to retype their details.
+A web app for writing, editing and tracking research paper submissions. The recording shows a search for a draft, then adding a co-author from an earlier paper without retyping their details.
 
 <a href="https://github.com/suhani-kumar/kotahi-sk"><img src="assets/kotahi.gif" width="100%" alt="Screen recording: searching the submissions table, opening a draft, and filling in a co-author by picking them from a search"></a>
 
