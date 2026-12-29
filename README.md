@@ -1,20 +1,17 @@
-<img src="assets/banner.svg" width="100%" alt="Suhani Kumar, spelled out in colorful grid cells that sort themselves into place">
+Hi, I'm Suhani. I build developer tools and full-stack web apps, mostly in Python and TypeScript.
 
-### I build developer tools and full-stack web apps, mostly in Python and TypeScript.
+### [Kotahi author dashboard](https://github.com/suhani-kumar/kotahi-sk)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/suhani-kumar/sql-review-toolkit"><img src="assets/sql-review.svg" width="100%" alt="A DELETE statement with no WHERE clause is scanned and flagged"></a>
-<h3><a href="https://github.com/suhani-kumar/sql-review-toolkit">sql-review-toolkit</a></h3>
-<p>Catches the <code>DELETE</code> without a <code>WHERE</code> hiding in your Python strings. It never runs your code, and when it can't analyze a query, it says so.</p>
-<p><b>Python, sqlglot, DuckDB, GitHub Actions</b></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/suhani-kumar/kotahi-sk"><img src="assets/kotahi.svg" width="100%" alt="A submission checklist ticks itself off until the paper is ready to submit"></a>
-<h3><a href="https://github.com/suhani-kumar/kotahi-sk">Kotahi author dashboard</a></h3>
-<p>Where researchers write, edit and track their paper submissions. A failed save keeps what you typed, and a checklist shows what's still missing.</p>
-<p><b>TypeScript, React, Express, SQLite, Drizzle</b></p>
-</td>
-</tr>
-</table>
+Researchers use it to write, edit and track their paper submissions. Here I'm finding a draft and adding a co-author from an earlier paper, so nobody has to retype their details.
+
+<a href="https://github.com/suhani-kumar/kotahi-sk"><img src="assets/kotahi.gif" width="100%" alt="Screen recording: searching the submissions table, opening a draft, and filling in a co-author by picking them from a search"></a>
+
+React, TypeScript, Express, SQLite
+
+### [sql-review-toolkit](https://github.com/suhani-kumar/sql-review-toolkit)
+
+A command-line tool that finds risky SQL inside Python files, like a `DELETE` with no `WHERE`. It never runs your code, and when it can't analyze a query, it says so.
+
+<a href="https://github.com/suhani-kumar/sql-review-toolkit"><img src="https://raw.githubusercontent.com/suhani-kumar/sql-review-toolkit/main/docs/assets/demo.svg" width="100%" alt="Terminal session: sql-review flags a DELETE without WHERE and an accidental Cartesian product as high severity"></a>
+
+Python, sqlglot
